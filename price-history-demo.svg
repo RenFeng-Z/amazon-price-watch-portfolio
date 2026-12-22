@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="475" viewBox="0 0 1040 475" role="img" aria-labelledby="title desc">
+<title id="title">价格历史记录示意</title><desc id="desc">模拟数据：手工导入两笔美元价格，可查看历史并导出。</desc>
+<rect width="1040" height="475" rx="22" fill="#eff4f6"/>
+<rect x="34" y="33" width="972" height="409" rx="18" fill="#fff" stroke="#d7e4e9"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#162c3b">
+<text x="65" y="84" font-size="26" font-weight="700">商品价格历史</text>
+<rect x="759" y="58" width="214" height="37" rx="18" fill="#e5f3f1"/>
+<text x="866" y="83" text-anchor="middle" font-size="16" font-weight="700" fill="#14665d">模拟数据 · 独立示意</text>
+<text x="65" y="126" font-size="18" fill="#456274">用同一个商品 ID，查看两次人工价格观察。</text>
+<rect x="64" y="155" width="910" height="52" rx="8" fill="#e9f1f5"/>
+<g font-size="17" font-weight="700"><text x="83" y="187">商品</text><text x="307" y="187">观察时间（UTC）</text><text x="611" y="187">价格</text><text x="785" y="187">记录来源</text></g>
+<g font-size="20"><text x="83" y="248">模拟商品</text><text x="307" y="248">2026-01-01 08:30</text><text x="611" y="248">10.10 USD</text><text x="785" y="248">手工 CSV</text><text x="83" y="313">模拟商品</text><text x="307" y="313">2026-01-02 00:30</text><text x="611" y="313">9.05 USD</text><text x="785" y="313">手工 CSV</text></g>
+<path d="M65 267 H974 M65 332 H974" stroke="#d9e4e9"/>
+<text x="65" y="390" font-size="18" fill="#14665d" font-weight="700">导出 CSV</text><text x="179" y="390" font-size="17" fill="#456274">商品、时间、价格、币种、来源随记录保存</text>
+</g></svg>
